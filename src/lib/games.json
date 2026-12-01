@@ -1510,7 +1510,7 @@
         "fighting",
         "platform"
       ],
-      "patch": "2026-10",
+      "patch": "2026-12",
       "owner": "Ubisoft",
       "disclaimer": "Character images © Blue Mammoth Games and Ubisoft Entertainment.",
       "proofSite": "ranked stats page (e.g. Corehalla) or a screenshot showing your rank",
@@ -1550,6 +1550,7 @@
         "Mako",
         "Mirage",
         "Mordex",
+        "Morgwyn",
         "Munin",
         "Queen Nai",
         "Nix",
@@ -1634,7 +1635,7 @@
         "fighting",
         "platform"
       ],
-      "patch": "2026-10",
+      "patch": "2026-12",
       "owner": "Aether Studios",
       "disclaimer": "Character images © Aether Studios.",
       "proofSite": "screenshot showing your rank (e.g. an Imgur link)",
@@ -1656,7 +1657,8 @@
         "Galvan",
         "La Reina",
         "Gouie",
-        "Slade"
+        "Slade",
+        "Burnette"
       ],
       "ranks": [
         {
