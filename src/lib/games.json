@@ -119,7 +119,7 @@
         "shooter",
         "hero"
       ],
-      "patch": "2026-10",
+      "patch": "2026-12",
       "owner": "Blizzard Entertainment",
       "proofSite": "public Overwatch career profile (overwatch.blizzard.com) or a tracker page showing your rank",
       "proofPlaceholder": "https://overwatch.blizzard.com/en-us/career/...",
@@ -150,6 +150,7 @@
         "Freja",
         "Genji",
         "Hanzo",
+        "Hudson",
         "Junkrat",
         "Mei",
         "Pharah",
