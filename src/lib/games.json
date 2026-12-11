@@ -2946,7 +2946,7 @@
         "shooter",
         "hero"
       ],
-      "patch": "2026-11",
+      "patch": "2026-12",
       "owner": "NetEase Games",
       "proofSite": "Tracker.gg Marvel Rivals profile",
       "proofPlaceholder": "https://tracker.gg/marvel-rivals/profile/ign/YOURNAME/overview",
@@ -3006,7 +3006,8 @@
         "Jubilee",
         "The Hood",
         "Gorr the God Butcher",
-        "Nightcrawler"
+        "Nightcrawler",
+        "Dracula"
       ],
       "roles": {
         "Vanguard": [
@@ -3023,7 +3024,8 @@
           "Angela",
           "Rogue",
           "Devil Dinosaur",
-          "The Hood"
+          "The Hood",
+          "Dracula"
         ],
         "Duelist": [
           "Black Panther",
