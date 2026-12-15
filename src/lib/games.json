@@ -536,7 +536,7 @@
         "mobile",
         "strategy"
       ],
-      "patch": "2026-11",
+      "patch": "2026-12",
       "owner": "Supercell",
       "proofSite": "RoyaleAPI profile (royaleapi.com) or a screenshot showing your league",
       "proofPlaceholder": "https://royaleapi.com/player/...",
@@ -552,6 +552,7 @@
         "Bandit",
         "Barbarian Barrel",
         "Barbarian Hut",
+        "Barbarian King",
         "Barbarians",
         "Bats",
         "Battle Healer",
@@ -667,6 +668,7 @@
         "X-Bow",
         "Zap",
         "Zappies",
+        "Archer Queen (Evo)",
         "Archers (Evo)",
         "Baby Dragon (Evo)",
         "Barbarians (Evo)",
@@ -741,6 +743,7 @@
           "Bandit",
           "Barbarian Barrel",
           "Barbarian Hut",
+          "Barbarian King",
           "Barbarians",
           "Bats",
           "Battle Healer",
@@ -865,9 +868,11 @@
           "Monk",
           "Little Prince",
           "Goblinstein",
-          "Boss Bandit"
+          "Boss Bandit",
+          "Barbarian King"
         ],
         "Evolutions": [
+          "Archer Queen (Evo)",
           "Archers (Evo)",
           "Baby Dragon (Evo)",
           "Barbarians (Evo)",
@@ -882,6 +887,7 @@
           "Executioner (Evo)",
           "Firecracker (Evo)",
           "Furnace (Evo)",
+          "Giant (Evo)",
           "Giant Snowball (Evo)",
           "Goblin Barrel (Evo)",
           "Goblin Cage (Evo)",
@@ -894,6 +900,7 @@
           "Lumberjack (Evo)",
           "Mega Knight (Evo)",
           "Minion Horde (Evo)",
+          "Mirror (Evo)",
           "Mortar (Evo)",
           "Musketeer (Evo)",
           "P.E.K.K.A (Evo)",
@@ -1425,7 +1432,7 @@
         "fighting",
         "anime"
       ],
-      "patch": "2026-10",
+      "patch": "2026-12",
       "owner": "Arc System Works",
       "proofSite": "screenshot showing your rank (e.g. an Imgur link)",
       "proofPlaceholder": "https://imgur.com/...",
@@ -1463,7 +1470,8 @@
         "Unika",
         "Lucy",
         "Jam Kuradoberi",
-        "Robo-Ky"
+        "Robo-Ky",
+        "Ragna the Bloodedge"
       ],
       "ranks": [
         {
@@ -1889,7 +1897,7 @@
       "genres": [
         "fighting"
       ],
-      "patch": "2026-10",
+      "patch": "2026-12",
       "owner": "Skybound",
       "disclaimer": "Character images © Skybound Entertainment.",
       "proofSite": "screenshot showing your rank (e.g. an Imgur link)",
@@ -1915,7 +1923,8 @@
         "Powerplex",
         "Universa",
         "The Immortal",
-        "Angstrom Levy"
+        "Angstrom Levy",
+        "Agent Spider"
       ],
       "ranks": [
         {
@@ -2789,6 +2798,7 @@
           "Pearl",
           "R-T",
           "Rico",
+          "Ruby",
           "Shelly",
           "Spike",
           "Surge",
@@ -2824,7 +2834,8 @@
           "Mandy",
           "Nani",
           "Pierce",
-          "Piper"
+          "Piper",
+          "Rey"
         ],
         "Artillery": [
           "Barley",
@@ -2834,6 +2845,7 @@
           "Larry & Lawrie",
           "Penny",
           "Sprout",
+          "Thunder Frogs",
           "Tick"
         ],
         "Controller": [
@@ -3069,7 +3081,8 @@
           "Ultron",
           "Gambit",
           "White Fox",
-          "Jubilee"
+          "Jubilee",
+          "Nightcrawler"
         ]
       },
       "ranks": [
@@ -3482,7 +3495,7 @@
       "genres": [
         "moba"
       ],
-      "patch": "2026-11",
+      "patch": "2026-12",
       "owner": "Valve",
       "proofSite": "Dotabuff or OpenDota profile",
       "proofPlaceholder": "https://www.dotabuff.com/players/...",
@@ -3615,7 +3628,8 @@
         "Muerta",
         "Ringmaster",
         "Kez",
-        "Largo"
+        "Largo",
+        "Bex & Bogg"
       ],
       "roles": {
         "Strength": [
@@ -3727,7 +3741,8 @@
           "Dark Willow",
           "Grimstroke",
           "Muerta",
-          "Ringmaster"
+          "Ringmaster",
+          "Bex & Bogg"
         ],
         "Universal": [
           "Dazzle",
@@ -4162,6 +4177,7 @@
           "Olaf",
           "Poppy",
           "Rammus",
+          "Rek'Sai",
           "Rengar",
           "Shyvana",
           "Skarner",
@@ -4204,6 +4220,7 @@
           "Pantheon",
           "Ryze",
           "Swain",
+          "Sylas",
           "Syndra",
           "Taliyah",
           "Talon",
