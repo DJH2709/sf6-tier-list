@@ -1711,7 +1711,7 @@
       "genres": [
         "fighting"
       ],
-      "patch": "2026-11",
+      "patch": "2026-12",
       "owner": "SNK",
       "disclaimer": "Character images © SNK Corporation and the owners of each guest character.",
       "proofSite": "screenshot showing your rank (e.g. an Imgur link)",
@@ -1750,7 +1750,8 @@
         "Kim Kaphwan",
         "Manjiro Sano",
         "Ken Ryuguji",
-        "Laocorn Gaudeamus"
+        "Laocorn Gaudeamus",
+        "Reina"
       ],
       "ranks": [
         {
